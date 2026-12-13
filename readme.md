@@ -4,4 +4,4 @@ This is a repository for the paper “The Truth Is Out There – How the Grand T
 
 
 - `/analysis` contains a Jupyter Notebook (version 7.4.4) for analysis with Python (version 3.9.12).
-- `appendix` contains the chapter’s online appendix.
+- `/appendix` contains the chapter’s online appendix.
